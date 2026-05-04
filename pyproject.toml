@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vbi-mcp"
+version = "0.1.0"
+description = "MCP server wrapping vbi-cli for LLM agents (Claude Code, Claude Desktop)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "vbi-cli @ git+https://github.com/sharkskinshark/vbi-cli.git@main",
+]
+
+[project.scripts]
+vbi-mcp = "vbi_mcp.server:serve"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["vbi_mcp*"]

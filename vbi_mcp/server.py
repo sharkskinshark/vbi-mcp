@@ -14,13 +14,13 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Any, Iterator
 
-from ..audit import has_critical, run_audit
-from ..export_cmd import build_export_report, sanitize_report
-from ..inventory import fetch_cached_status, run_inventory
-from ..live import collect_live_records
-from ..map_cmd import build_map_relationships
-from ..registry import get_adapters
-from ..runtime_cmd import (
+from vbi.audit import has_critical, run_audit
+from vbi.export_cmd import build_export_report, sanitize_report
+from vbi.inventory import fetch_cached_status, run_inventory
+from vbi.live import collect_live_records
+from vbi.map_cmd import build_map_relationships
+from vbi.registry import get_adapters
+from vbi.runtime_cmd import (
     build_cleanup_plan,
     filter_plan_by_groups,
     scan_runtime_processes,
